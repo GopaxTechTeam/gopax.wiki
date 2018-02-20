@@ -286,7 +286,6 @@ GET /assets
 ### 요청
 ```
 GET /trading-pairs
-GET /trading-pairs/stats
 ```
 ### 응답
 ```
